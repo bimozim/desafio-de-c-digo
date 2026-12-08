@@ -1,8 +1,8 @@
-# Desafios de Lógica em Java ☕
+# Desafios de Lógica em Java
 
 Repositório de estudos com **três exercícios de lógica de programação em Java 21**. Cada desafio é independente, executável pelo terminal e contém comentários curtos para facilitar a revisão.
 
-> **Nota:** soluções criadas com auxílio de IA para fins de estudo. O objetivo é compreender, testar e adaptar cada algoritmo.
+> Repositório de exercícios de estudo. Recomenda-se executar, modificar e explicar as soluções para consolidar os conceitos.
 
 ## Desafios
 
