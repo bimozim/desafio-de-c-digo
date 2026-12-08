@@ -1,0 +1,11 @@
+# Arquivos gerados pela compilação Java
+*.class
+
+# Configurações pessoais das IDEs
+.idea/
+.vscode/
+*.iml
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
