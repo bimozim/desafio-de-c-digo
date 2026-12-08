@@ -4,10 +4,8 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.Scanner;
 
-/**
- * Desafio 3: contar palavras e ordenar por frequência decrescente.
- * Empates são apresentados em ordem alfabética.
- */
+
+
 public class AnalisadorDePalavras {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
@@ -16,7 +14,7 @@ public class AnalisadorDePalavras {
             String frase = scanner.nextLine()
                     .toLowerCase(Locale.forLanguageTag("pt-BR"));
 
-            // Mantém letras Unicode, inclusive acentos.
+
             String texto = frase.replaceAll("[^\\p{L}\\p{N}]+", " ").trim();
             if (texto.isEmpty()) {
                 System.out.println("Nenhuma palavra encontrada.");
